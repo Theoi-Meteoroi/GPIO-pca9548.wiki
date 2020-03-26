@@ -1,7 +1,8 @@
-Welcome to the GPIO-pca9548 wiki!
+### DTS references and debug notes
 
+https://packages.debian.org/buster/device-tree-compiler
 
-DTS references and debug notes
+https://github.com/raspberrypi/firmware/tree/master/boot/overlays
 
 https://github.com/raspberrypi/documentation/blob/master/configuration/device-tree.md
 
